@@ -41,11 +41,23 @@
 
 ## ✨ Highlights
 
-| | | |
-|:---:|:---:|:---:|
-| 🏆 **A leaderboard of your drivers**<br><sub>Every driver you test, ranked, with a "Best driver" pick</sub> | 📉 **Real frame times**<br><sub>Average FPS, 1% and 0.1% lows from PresentMon</sub> | 🔥 **Stability tests**<br><sub>Watches for crashes, driver resets and hardware errors</sub> |
-| ⚖️ **Fair comparisons**<br><sub>Spots capped runs and other programs using the GPU</sub> | 🎯 **Clean measurements**<br><sub>Counts only once the benchmark has started and frames are steady</sub> | 📊 **Charts and frame-time graphs**<br><sub>Every driver against your baseline, run by run</sub> |
-| 🧭 **Drift check**<br><sub>Reminds you to re-test after Windows updates or as results age</sub> | 🙌 **Hands off your drivers**<br><sub>You install drivers. It never installs or removes them</sub> | ⏱️ **Time left**<br><sub>A whole-test progress bar and an estimate of when it ends</sub> |
+<table>
+  <tr>
+    <td align="center" width="33%">🏆 <b>A leaderboard of your drivers</b><br><sub>Every driver you test, ranked, with a "Best driver" pick</sub></td>
+    <td align="center" width="33%">📉 <b>Real frame times</b><br><sub>Average FPS, 1% and 0.1% lows from PresentMon</sub></td>
+    <td align="center" width="33%">🔥 <b>Stability tests</b><br><sub>Watches for crashes, driver resets and hardware errors</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">⚖️ <b>Fair comparisons</b><br><sub>Spots capped runs and other programs using the GPU</sub></td>
+    <td align="center" width="33%">🎯 <b>Clean measurements</b><br><sub>Counts only once the benchmark has started and frames are steady</sub></td>
+    <td align="center" width="33%">📊 <b>Charts and frame-time graphs</b><br><sub>Every driver against your baseline, run by run</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">🧭 <b>Drift check</b><br><sub>Reminds you to re-test after Windows updates or as results age</sub></td>
+    <td align="center" width="33%">🙌 <b>Hands off your drivers</b><br><sub>You install drivers. It never installs or removes them</sub></td>
+    <td align="center" width="33%">⏱️ <b>Time left</b><br><sub>A whole-test progress bar and an estimate of when it ends</sub></td>
+  </tr>
+</table>
 
 Plus FurMark 2 (OpenGL and Vulkan), Unigine Heaven and Superposition with up to 4 sets of settings each, score weights you can change, **Retest unsure benchmarks**, a checklist of the driver installers you've downloaded, and Dark, Midnight, Graphite and Light themes. DriverDuel keeps your PC awake during a test and updates itself.
 
@@ -62,7 +74,7 @@ Plus FurMark 2 (OpenGL and Vulkan), Unigine Heaven and Superposition with up to 
 5. Install any missing benchmark tools. **Settings → Tools** has a **Download** button for each, which opens its official page in your browser.
 6. Install the driver you want to test, open **Run test**, pick your benchmarks and press **Start test**. Install the next driver and test again.
 
-| Tool | Get it from | |
+| Tool | Get it from | Used for |
 |---|---|---|
 | PresentMon | [github.com/GameTechDev/PresentMon](https://github.com/GameTechDev/PresentMon/releases) (the console `.exe`, not the `.msi`) | Needed |
 | FurMark 2 | [geeks3d.com/furmark](https://www.geeks3d.com/furmark/downloads/) | Benchmark and stress test |
@@ -241,7 +253,7 @@ DriverDuel checks GitHub for a new version at start and every 6 hours, and downl
 - Download DriverDuel only from the [releases page](https://github.com/JakeCoolnia/DriverDuel/releases/latest). Each file there shows its **sha256** fingerprint. To check your download hasn't been changed, run this in PowerShell in the folder you downloaded to and check that the two match:
 
   ```powershell
-  Get-FileHash .\DriverDuel-Setup-*.exe -Algorithm SHA256
+  Get-FileHash DriverDuel*.exe
   ```
 
   Upper or lower case doesn't matter. If they don't match, don't run the file.
