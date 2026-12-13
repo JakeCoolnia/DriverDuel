@@ -43,19 +43,23 @@
 
 <table>
   <tr>
-    <td align="center" width="33%">🏆 <b>A leaderboard of your drivers</b><br><sub>Every driver you test, ranked, with a "Best driver" pick</sub></td>
-    <td align="center" width="33%">📉 <b>Real frame times</b><br><sub>Average FPS, 1% and 0.1% lows from PresentMon</sub></td>
-    <td align="center" width="33%">🔥 <b>Stability tests</b><br><sub>Watches for crashes, driver resets and hardware errors</sub></td>
+    <td align="center" width="50%">🏆 <b>A leaderboard of your drivers</b><br><sub>Every driver you test, ranked, with a "Best driver" pick</sub></td>
+    <td align="center" width="50%">📉 <b>Real frame times</b><br><sub>Average FPS, 1% and 0.1% lows from PresentMon</sub></td>
   </tr>
   <tr>
-    <td align="center" width="33%">⚖️ <b>Fair comparisons</b><br><sub>Spots capped runs and other programs using the GPU</sub></td>
-    <td align="center" width="33%">🎯 <b>Clean measurements</b><br><sub>Counts only once the benchmark has started and frames are steady</sub></td>
-    <td align="center" width="33%">📊 <b>Charts and frame-time graphs</b><br><sub>Every driver against your baseline, run by run</sub></td>
+    <td align="center" width="50%">🔥 <b>Stability tests</b><br><sub>Watches for crashes, driver resets and hardware errors</sub></td>
+    <td align="center" width="50%">⚖️ <b>Fair comparisons</b><br><sub>Spots capped runs and other programs using the GPU</sub></td>
   </tr>
   <tr>
-    <td align="center" width="33%">🧭 <b>Drift check</b><br><sub>Reminds you to re-test after Windows updates or as results age</sub></td>
-    <td align="center" width="33%">🙌 <b>Hands off your drivers</b><br><sub>You install drivers. It never installs or removes them</sub></td>
-    <td align="center" width="33%">⏱️ <b>Time left</b><br><sub>A whole-test progress bar and an estimate of when it ends</sub></td>
+    <td align="center" width="50%">🎯 <b>Clean measurements</b><br><sub>Counts only once the benchmark has started and frames are steady</sub></td>
+    <td align="center" width="50%">📊 <b>Charts and frame-time graphs</b><br><sub>Every driver against your baseline, run by run</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">🧭 <b>Drift check</b><br><sub>Reminds you to re-test after Windows updates or as results age</sub></td>
+    <td align="center" width="50%">🙌 <b>Hands off your drivers</b><br><sub>You install drivers. It never installs or removes them</sub></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">⏱️ <b>Time left</b><br><sub>A whole-test progress bar and an estimate of when it ends</sub></td>
   </tr>
 </table>
 
