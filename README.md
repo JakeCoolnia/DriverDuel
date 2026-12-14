@@ -48,7 +48,7 @@
   </tr>
   <tr>
     <td align="center" width="50%">🔥 <b>Stability tests</b><br><sub>Watches for crashes, driver resets and hardware errors</sub></td>
-    <td align="center" width="50%">⚖️ <b>Fair comparisons</b><br><sub>Spots capped runs and other programs using the GPU</sub></td>
+    <td align="center" width="50%">⚖️ <b>Fair comparisons</b><br><sub>Spots capped runs, other programs using the GPU and results measured differently</sub></td>
   </tr>
   <tr>
     <td align="center" width="50%">🎯 <b>Clean measurements</b><br><sub>Counts only once the benchmark has started and frames are steady</sub></td>
@@ -59,11 +59,15 @@
     <td align="center" width="50%">🙌 <b>Hands off your drivers</b><br><sub>You install drivers. It never installs or removes them</sub></td>
   </tr>
   <tr>
-    <td align="center" colspan="2">⏱️ <b>Time left</b><br><sub>A whole-test progress bar and an estimate of when it ends</sub></td>
+    <td align="center" width="50%">⏱️ <b>Time left</b><br><sub>A whole-test progress bar and an estimate of when it ends</sub></td>
+    <td align="center" width="50%">📝 <b>Saved test logs</b><br><sub>Every test's log, kept with its results to read, copy or save</sub></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">🔔 <b>Test-finished notification</b><br><sub>A Windows notification when a test finishes, stops or fails. Click it for the log</sub></td>
   </tr>
 </table>
 
-Plus FurMark 2 (OpenGL and Vulkan), Unigine Heaven and Superposition with up to 4 sets of settings each, score weights you can change, **Retest unsure benchmarks**, a checklist of the driver installers you've downloaded, and Dark, Midnight, Graphite and Light themes. DriverDuel keeps your PC awake during a test and updates itself.
+Plus FurMark 2 (OpenGL and Vulkan), Unigine Heaven and Superposition with up to 4 sets of settings each, score weights you can change, **Retest unsure benchmarks**, a checklist of the driver installers you've downloaded, and Dark, Midnight, Graphite and Light themes. DriverDuel keeps your PC awake during a test, updates itself, and shows what's new after each update.
 
 <p align="right"><sub><a href="#-contents">↑ Back to contents</a></sub></p>
 
@@ -72,7 +76,7 @@ Plus FurMark 2 (OpenGL and Vulkan), Unigine Heaven and Superposition with up to 
 ## 💻 Get started
 
 1. Download **`DriverDuel-Setup-x.y.z.exe`** (about 110 MB) from the [latest release](https://github.com/JakeCoolnia/DriverDuel/releases/latest).
-2. Run it. If Windows says **"Windows protected your PC"**, click **More info → Run anyway**.
+2. Run it. If Windows says **"Windows protected your PC"**, click **More info → Run anyway**. If it says **"Smart App Control blocked an app"**, see [the FAQ](#smart-app-control).
 3. It installs for your Windows account only and adds Start menu and desktop shortcuts.
 4. Open DriverDuel. Windows asks for admin **every time**, because recording frame times needs it.
 5. Install any missing benchmark tools. **Settings → Tools** has a **Download** button for each, which opens its official page in your browser.
@@ -90,7 +94,7 @@ Install each tool to its default folder and DriverDuel finds it by itself, or po
 
 **Requirements:** Windows 10 or 11 (64-bit) and an NVIDIA graphics card. DriverDuel was built and tested on a GeForce RTX card. Turn off V-Sync and frame limiters while testing, or every driver scores the same.
 
-Found a bug or have an idea? [Open an issue](https://github.com/JakeCoolnia/DriverDuel/issues).
+See what's changed in each version in the [changelog](CHANGELOG.md). Found a bug or have an idea? [Open an issue](https://github.com/JakeCoolnia/DriverDuel/issues).
 
 <p align="right"><sub><a href="#-contents">↑ Back to contents</a></sub></p>
 
@@ -113,6 +117,7 @@ Click a page below to see what it does.
 - **Ties are called ties.** Differences smaller than the run-to-run noise show as **tie**, so you don't chase a 0.3% win.
 - **Ranked on the same benchmarks.** Every driver is ranked only on the benchmarks they all have, and a banner says which ones count.
 - **A stability badge** for each driver: Pass, Warning, Fail or Not tested. A driver that has ever failed can never be **Best driver**.
+- **Results measured differently are flagged.** 1.0.6 changed where each run's count starts, which moved some numbers a little. Where drivers were measured different ways and it shows, the leaderboard says which, by how much, and what to do.
 - **By benchmark** charts under the leaderboard show every driver's average, 1% and 0.1% lows side by side.
 
 <img src="screenshots/by-benchmark.png" alt="By benchmark charts for FurMark, Heaven and Superposition" width="100%">
@@ -127,7 +132,10 @@ Click a page below to see what it does.
 - **Frame times** for a run, next to the baseline's: slowest frame, stutters, frame count, and bars for the average, 1% and 0.1% lows.
 - **FPS over the run**, with each run's 1% low as a dashed line. The further the line sits below its curve, the more uneven the frames.
 - **Stalls** are marked and explained: one at the same point in every run is part of the benchmark; one only in this run was most likely something else on the PC.
-- **Leave out** a test that ran while something else was using the PC. Nothing is deleted, and **Count again** puts it back.
+- **Leave out** a run or a whole test that ran while something else was using the PC. It stays listed with its numbers and graph but doesn't count, and **Count again** puts it back. **Delete** removes it for good, and **Show all** lists every run.
+- **Every test's log**: **Tests → Log** shows what happened during that test, line by line, to read, copy or save as a text file.
+
+<img src="screenshots/test-log.png" alt="A test's saved log in a driver's details" width="100%">
 
 <img src="screenshots/driver-detail.png" alt="A driver's benchmarks with frame times compared with the baseline" width="100%">
 
@@ -145,7 +153,8 @@ Click a page below to see what it does.
 - **Test length:** **Quick** makes FurMark runs shorter. Heaven and Superposition always run their own fixed length.
 - **Stability test:** Quick, Standard or Long, with an optional Heaven leg.
 - **A ready check** before it starts: programs using 5% or more of the GPU are listed, with **Check again**, **Start anyway** and **Cancel**.
-- **Live view** while it runs: FPS now, min, average and max so far, a whole-test progress bar and the time left.
+- **Live view** while it runs: FPS now, min, average and max so far, a whole-test progress bar and the time left. After a restart, the page shows the last test's log.
+- **A Windows notification** when the test finishes, stops or fails, with the result or the reason. Click it and DriverDuel opens on its log (Windows asks for admin first, as when DriverDuel starts).
 - **Retest these** lists benchmarks worth running again, because their runs disagree or they're too close to call, and reruns only those.
 
 <img src="screenshots/run-test.png" alt="The Run test page" width="100%">
@@ -179,7 +188,9 @@ Every benchmark run is checked against the Windows Event Log too. If the PC cras
 - **Test settings:** resolution, run lengths and how many runs count.
 - **Score:** change how much the 1% low, average and 0.1% low count. Every driver is re-ranked straight away, with nothing to test again.
 - **Drift check:** a reminder to re-test your baseline when its results are old or Windows has been updated since.
-- **Updates**, and **Add desktop shortcut**, which opens DriverDuel as admin straight away.
+- **Notifications**: turn the test-finished notification on or off.
+- **Updates**: install silently when DriverDuel closes, or straight away with **Restart to update**, and see **What's new** again.
+- **Add desktop shortcut**, which opens DriverDuel as admin straight away.
 
 <img src="screenshots/settings.png" alt="Settings: themes and tools" width="100%">
 </details>
@@ -234,6 +245,8 @@ flowchart LR
 
 PresentMon needs admin rights to record frame times, so the installed app always opens as admin and Windows asks (UAC) each time. As admin, DriverDuel also reads the Event Log for driver resets and crashes, and the GPU time each program uses, to warn about anything that interfered. It refuses to start if it's launched with remote-debugging switches, so nothing can attach to it and borrow those rights.
 
+The installer also registers a `driverduel://` link for your Windows account, so clicking DriverDuel's notification opens it, through the same admin prompt. The link can only open DriverDuel on its Run test page, and uninstalling removes it.
+
 ### 🌐 What DriverDuel connects to
 
 | Service | Why | When |
@@ -245,11 +258,13 @@ There's **no DriverDuel server**, no analytics and no tracking.
 
 ### 💾 What stays on your PC
 
-Your results live in `%APPDATA%\DriverDuel\results.db`, and are kept when you update or uninstall. DriverDuel keeps every run's raw numbers, which is why new score weights re-rank every driver straight away. Heaven gets a fresh settings file in DriverDuel's own folder each run. Heaven and Superposition still write their own small log files into their own folders.
+Your results live in `%APPDATA%\DriverDuel\results.db`, and are kept when you update or uninstall. DriverDuel keeps every run's raw numbers and each test's log, which is why new score weights re-rank every driver straight away. Heaven gets a fresh settings file in DriverDuel's own folder each run. Heaven and Superposition still write their own small log files into their own folders.
 
 ### 🔄 Automatic updates
 
-DriverDuel checks GitHub for a new version at start and every 6 hours, and downloads it quietly, never during a test. The sidebar says when it's ready, and it installs only when you press **Restart to update** in **Settings → Updates**. Closing the app doesn't install it.
+DriverDuel checks GitHub for a new version at start and every 6 hours, and downloads it quietly, never during a test. It installs silently when you close DriverDuel, with no installer window, and doesn't reopen by itself. **Restart to update** in **Settings → Updates** installs it straight away, and you can turn off installing on close there. Afterwards a **What's new** card at the top of the leaderboard lists what changed.
+
+<img src="screenshots/whats-new.png" alt="What's new card on the leaderboard after an update" width="100%">
 
 ### 🔍 Check it yourself
 
@@ -286,10 +301,15 @@ No, on purpose. You install each driver yourself (with NVIDIA's installer, or ho
 Not at the moment. DriverDuel reads the driver version and GPU readings with NVIDIA's `nvidia-smi`, so it needs an NVIDIA card and driver. On a PC without one it says **No NVIDIA driver found**.
 </details>
 
-<details>
-<summary><b>Why does Windows warn me about the installer?</b></summary>
+<details id="smart-app-control">
+<summary><b>Why does Windows warn me, or block the installer?</b></summary>
 
-DriverDuel isn't code-signed yet, so Windows treats it as coming from an unknown publisher. Click **More info → Run anyway**. You can [check the file's fingerprint](#-check-it-yourself) first.
+DriverDuel isn't code-signed yet, so Windows treats it as coming from an unknown publisher. You can [check the file's fingerprint](#-check-it-yourself) first.
+
+- **"Windows protected your PC"** (SmartScreen): click **More info → Run anyway**. This warning fades as more people install DriverDuel.
+- **"Smart App Control blocked an app"**: Smart App Control is a Windows 11 setting that blocks every app that isn't code-signed, and it has no **Run anyway** button. While it's on, Windows won't run the installer or DriverDuel itself. It's only ever on for PCs that started with a fresh install of Windows 11, and most turn it off by themselves after a trial period. To check, open **Windows Security → App & browser control → Smart App Control settings**. The only way to install DriverDuel on that PC is to turn it **Off**. Think about it first: it's a security feature, and on some versions of Windows you can't turn it back on without reinstalling Windows.
+
+If DriverDuel is already installed and working, neither affects you, and updates keep working as normal.
 </details>
 
 <details>
