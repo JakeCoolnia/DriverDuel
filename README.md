@@ -63,7 +63,8 @@
     <td align="center" width="50%">📝 <b>Saved test logs</b><br><sub>Every test's log, kept with its results to read, copy or save</sub></td>
   </tr>
   <tr>
-    <td align="center" colspan="2">🔔 <b>Test-finished notification</b><br><sub>A Windows notification when a test finishes, stops or fails. Click it for the log</sub></td>
+    <td align="center" width="50%">🔔 <b>Test-finished notification</b><br><sub>A Windows notification when a test finishes, stops or fails. Click it for the log</sub></td>
+    <td align="center" width="50%">🧩 <b>Stutters and their causes</b><br><sub>Stutters a minute, steady frames, and the likely cause of each slow frame</sub></td>
   </tr>
 </table>
 
@@ -128,10 +129,11 @@ Click a page below to see what it does.
 
 <br>
 
-- **Every benchmark** with its runs, min, average and max FPS, 1% and 0.1% lows, spread and the difference from the baseline.
-- **Frame times** for a run, next to the baseline's: slowest frame, stutters, frame count, and bars for the average, 1% and 0.1% lows.
+- **Every benchmark** with its runs, min, average and max FPS, 1% and 0.1% lows, spread, **Stutters / min**, **Steady** frames and the difference from the baseline.
+- **Frame times** for a run, next to the baseline's: slowest frame, spikes, stutters a minute, steady frames, frame count, and bars for the average, 1% and 0.1% lows.
 - **FPS over the run**, with each run's 1% low as a dashed line. The further the line sits below its curve, the more uneven the frames.
-- **Stalls** are marked and explained: one at the same point in every run is part of the benchmark; one only in this run was most likely something else on the PC.
+- **Slow frames** are marked under the chart: grey dots are the benchmark's own scene changes (in every run, so not counted), triangles are stutters. Hover one for its likely cause, and **Likely causes of slow frames** lists them: the GPU was busy, it was waiting on the game or CPU, its clock had dropped, or only the first run had them (shaders being built).
+- **Stalls** are explained: one at the same point in every run is part of the benchmark; one only in this run was most likely something else on the PC.
 - **Leave out** a run or a whole test that ran while something else was using the PC. It stays listed with its numbers and graph but doesn't count, and **Count again** puts it back. **Delete** removes it for good, and **Show all** lists every run.
 - **Every test's log**: **Tests → Log** shows what happened during that test, line by line, to read, copy or save as a text file.
 

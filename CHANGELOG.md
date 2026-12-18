@@ -2,6 +2,17 @@
 
 What changed in each version, newest first. DriverDuel shows the same notes after an update, in the **What's new** card on the leaderboard.
 
+## 1.0.8
+
+- How smooth each run was, in two numbers next to the FPS: Stutters / min (hitches each minute; slow frames in a row count once) and Steady (the share of frames close to the frames around them). They show for each benchmark when you open a driver on the leaderboard, and in its frame-time card.
+- Slow frames are marked under the FPS chart. Grey dots are the benchmark's own scene changes (they happen in every run, so they don't count as stutters); triangles are stutters. Hover a triangle for its likely cause.
+- Likely causes of slow frames: a list under the chart says what probably caused them, with examples. The GPU was busy, the GPU was waiting on the game or CPU, the GPU clock had dropped, or only the first run had them (shaders being built the first time). These are strong clues, not proof.
+- Results from before 1.0.8 get their numbers from their saved frame times a moment after DriverDuel starts. Their causes go by timing only, because older versions didn't record what the GPU was doing.
+- The frame-time card's old Stutters column (frames over 2.5× the run's typical frame) is now called Spikes.
+- The leaderboard redraws faster with many results (about 4× with 30 drivers).
+- Fixed: a stress test with a video memory load showed a far too low "worst second", because FurMark's half-filled first second counted. The worst second now skips the settling time after the first frame, and older stress results are corrected too.
+- Fixed: the stress test log said how frames reach the screen only after each leg had finished. It now says it a few seconds after the leg starts.
+
 ## 1.0.7
 
 - Results measured differently are flagged. 1.0.6 changed where each run's count starts, which moved some numbers (Heaven's average FPS by about 1%). Where drivers were measured different ways and it shows in the numbers, the leaderboard says which, how much, and what to do; Retest unsure benchmarks includes them.
