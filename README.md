@@ -64,7 +64,7 @@
   </tr>
   <tr>
     <td align="center" width="50%">🔔 <b>Test-finished notification</b><br><sub>A Windows notification when a test finishes, stops or fails. Click it for the log</sub></td>
-    <td align="center" width="50%">🧩 <b>Stutters and their causes</b><br><sub>Stutters a minute, steady frames, and the likely cause of each slow frame</sub></td>
+    <td align="center" width="50%">🧩 <b>Stutters and their causes</b><br><sub>Every stutter listed with when it happened, its likely cause, and a fix tip when there's a simple one</sub></td>
   </tr>
 </table>
 
@@ -133,6 +133,7 @@ Click a page below to see what it does.
 - **Frame times** for a run, next to the baseline's: slowest frame, spikes, stutters a minute, steady frames, frame count, and bars for the average, 1% and 0.1% lows.
 - **FPS over the run**, with each run's 1% low as a dashed line. The further the line sits below its curve, the more uneven the frames.
 - **Slow frames** are marked under the chart: grey dots are the benchmark's own scene changes (in every run, so not counted), triangles are stutters. Hover one for its likely cause, and **Likely causes of slow frames** lists them: the GPU was busy, it was waiting on the game or CPU, its clock had dropped, or only the first run had them (shaders being built).
+- **Stutters**: every stutter of a driver on a benchmark, in a list under the chart: which run, when, how long the frame took, the likely cause, why DriverDuel thinks so, and a fix tip when there's a simple one (suggestions only: it never changes a setting). Click a stutter and the chart jumps to it. On top of the causes above: **This driver** (slow at the same spot only on this driver, smooth on the baseline), **Another window** came to the front, a **Windows event** (Windows Update, a Defender scan, a driver or hardware report), or a busy background program, by name.
 - **Stalls** are explained: one at the same point in every run is part of the benchmark; one only in this run was most likely something else on the PC.
 - **Leave out** a run or a whole test that ran while something else was using the PC. It stays listed with its numbers and graph but doesn't count, and **Count again** puts it back. **Delete** removes it for good, and **Show all** lists every run.
 - **Every test's log**: **Tests → Log** shows what happened during that test, line by line, to read, copy or save as a text file.
@@ -142,6 +143,8 @@ Click a page below to see what it does.
 <img src="screenshots/driver-detail.png" alt="A driver's benchmarks with frame times compared with the baseline" width="100%">
 
 <img src="screenshots/frame-times.png" alt="Frame times and FPS over the run for Unigine Heaven" width="100%">
+
+<img src="screenshots/stutters.png" alt="The Stutters list: each stutter with its run, time, likely cause and fix tip" width="100%">
 </details>
 
 ### ▶️ Testing
@@ -260,7 +263,7 @@ There's **no DriverDuel server**, no analytics and no tracking.
 
 ### 💾 What stays on your PC
 
-Your results live in `%APPDATA%\DriverDuel\results.db`, and are kept when you update or uninstall. DriverDuel keeps every run's raw numbers and each test's log, which is why new score weights re-rank every driver straight away. Heaven gets a fresh settings file in DriverDuel's own folder each run. Heaven and Superposition still write their own small log files into their own folders.
+Your results live in `%APPDATA%\DriverDuel\results.db`, and are kept when you update or uninstall. DriverDuel keeps every run's raw numbers and each test's log, which is why new score weights re-rank every driver straight away. To explain stutters, each run also saves which other windows came to the front, the busiest other program each second, and Windows Update or Defender activity from Windows' Event Log; these stay in the same file and are never sent anywhere. Heaven gets a fresh settings file in DriverDuel's own folder each run. Heaven and Superposition still write their own small log files into their own folders.
 
 ### 🔄 Automatic updates
 
