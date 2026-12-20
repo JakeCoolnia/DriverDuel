@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <img src="screenshots/leaderboard.png" alt="DriverDuel leaderboard with the best driver for this PC" width="92%">
+  <img src="docs/showcase.gif" alt="A short tour of DriverDuel: running a test, the leaderboard, benchmark charts and the numbers for each benchmark" width="92%">
 </p>
 
 > [!NOTE]
