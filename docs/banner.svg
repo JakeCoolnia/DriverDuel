@@ -33,6 +33,6 @@
     <rect x="639" y="104" width="112" height="34" rx="17" fill="none" stroke="#3a4258" stroke-width="2"/>
     <text x="695" y="127" fill="#9aa3b8" font-size="17" font-weight="600" text-anchor="middle">for NVIDIA</text>
     <text x="268" y="206" fill="url(#accent)" font-size="34" font-weight="700" letter-spacing="-0.5">Find the best graphics driver for your PC.</text>
-    <text x="268" y="246" fill="#9aa3b8" font-size="19">Benchmarks · 1% and 0.1% lows · stress tests · driver leaderboard</text>
+    <text x="268" y="246" fill="#9aa3b8" font-size="19">Benchmarks · stress tests · driver leaderboard · stutter detection</text>
   </g>
 </svg>
