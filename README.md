@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/JakeCoolnia/DriverDuel/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/JakeCoolnia/DriverDuel?style=for-the-badge&color=4aa8ff&label=Latest"></a>
-  <a href="https://github.com/JakeCoolnia/DriverDuel/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/JakeCoolnia/DriverDuel/total?style=for-the-badge&color=ff8a3d&labelColor=1d2333&label=Downloads"></a>
+  <a href="https://github.com/JakeCoolnia/DriverDuel/releases/latest"><img alt="Latest release" src="https://raw.githubusercontent.com/JakeCoolnia/DriverDuel/badges/latest.svg"></a>
+  <a href="https://github.com/JakeCoolnia/DriverDuel/releases"><img alt="Downloads" src="https://raw.githubusercontent.com/JakeCoolnia/DriverDuel/badges/downloads.svg"></a>
   <img alt="Windows 10 and 11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?style=for-the-badge&logo=windows11&logoColor=white">
   <a href="LICENSE"><img alt="Licence: GPL-3.0" src="https://img.shields.io/badge/Licence-GPL--3.0-4caf50?style=for-the-badge"></a>
   <a href="https://github.com/JakeCoolnia/DriverDuel-source"><img alt="Source code" src="https://img.shields.io/badge/Source-Open-1d2333?style=for-the-badge&logo=github"></a>
