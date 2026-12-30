@@ -1,0 +1,33 @@
+# Keeps the README's version and download badges up to date, on their own "badges" branch.
+name: Badges
+
+on:
+  release:
+    types: [released, deleted]
+  schedule:
+    - cron: '17 */3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: badges
+
+jobs:
+  badges:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - run: node .github/badges.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      # One commit, replaced each time, so the numbers never fill up the project's history.
+      - run: |
+          cd badges
+          git init -q -b badges
+          git add .
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -qm 'Version and download badges'
+          git push -qf "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" badges
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
